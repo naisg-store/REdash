@@ -245,6 +245,24 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
+        "Record_Number": "E2026-0948",
+        "Applied_Date": "11/28/2026",
+        "Status": "Issued",
+        "Address": "639 VISTA BONITA NEWPORT BEACH CA 92660",
+        "Description": "Upgrade main electrical panel from 100a to 200a"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "E2026-0949",
+        "Applied_Date": "11/28/2026",
+        "Status": "Issued",
+        "Address": "421 TUSTIN AVE NEWPORT BEACH CA 92663",
+        "Description": "SFR \u2013 Install one temporary construction power pole with meter socket, electrical service panel, grounding system, circuit breakers, and GFCI-protected receptacles at 421 Tustin Avenue, Newport Beach. Temporary electrical service is for jobsite operations associated with the existing approved demolition permit. Request electrical inspection and utility service release to Southern California Edison (SCE)."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
         "Record_Number": "FC2026-0175",
         "Applied_Date": "11/24/2026",
         "Status": "Issued",
@@ -407,6 +425,15 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
+        "Record_Number": "HE2026-0088",
+        "Applied_Date": "11/28/2026",
+        "Status": "Applied",
+        "Address": "WEST ANCHORAGE CA",
+        "Description": "Move a mooring ball please"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
         "Record_Number": "M2026-0100",
         "Applied_Date": "11/23/2026",
         "Status": "Issued",
@@ -556,15 +583,6 @@
         "Status": "Issued",
         "Address": "15 LANDPORT NEWPORT BEACH CA 92660",
         "Description": "PLMB - GAS LINE FOR FIRE PIT & BBQ"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "PI2026-1405",
-        "Applied_Date": "11/21/2026",
-        "Status": "Approved",
-        "Address": "2632 CIRCLE DR NEWPORT BEACH CA 92663",
-        "Description": "SFR SOLAR PV SYSTEM 3.08 KW, 7 MODULES"
     },
     {
         "City": "Newport Beach",
@@ -1519,24 +1537,6 @@
         "Status": "Plan Check Applied",
         "Address": "111 21ST PL NEWPORT BEACH CA 92663",
         "Description": "COMM TI FACADE UPGRADES \"BOTTEGA A MARE\""
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3054",
-        "Applied_Date": "11/21/2026",
-        "Status": "Void",
-        "Address": "100 CIVIC CENTER DR NEWPORT BEACH CA 92660",
-        "Description": ""
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3055",
-        "Applied_Date": "11/21/2026",
-        "Status": "Applied",
-        "Address": "100 CIVIC CENTER DR NEWPORT BEACH CA 92660",
-        "Description": "test"
     },
     {
         "City": "Newport Beach",

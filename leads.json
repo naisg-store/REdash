@@ -1,5 +1,29 @@
 [
   {
+    "id": "26TMP-021345",
+    "date": "11/29/2026",
+    "address": "617 18th St 101",
+    "zip": "Unknown",
+    "event": "Residential Combo",
+    "description": "CONVERT 2 (E) DETACHED GARAGES TO 2 (N) 2-STORY ADU'S (ADU 1 = 960 SF W/ 63 SF BALCONY & 499 ROOF DECK / ADU 2 = 960 SF W/ 63 SF BALCONY & 499 SF ROOF DECK) ***ADDRESS REQUEST TO PLANNING REQUIRED*** ***NEED SOLAR PERMIT ISSUED BEFORE FRAMING***",
+    "status": "Permit Issued",
+    "action": "ADU Investor Lead",
+    "scope": "Micro / Routine",
+    "contractor": "GC Attached"
+  },
+  {
+    "id": "26TMP-021383",
+    "date": "11/28/2026",
+    "address": "19182 Bikini Ln",
+    "zip": "Unknown",
+    "event": "Residential Combo",
+    "description": "Detached 770 SF Accessory Dwelling Unit",
+    "status": "Permit Issued",
+    "action": "ADU Investor Lead",
+    "scope": "Micro / Routine",
+    "contractor": "GC Attached"
+  },
+  {
     "id": "26TMP-021377",
     "date": "11/27/2026",
     "address": "15142 Hanover Ln",
@@ -104,18 +128,6 @@
     "description": "Panel upgrade from 100 amps to 200 amps and ChargePoint NEMA plug EV Charger installation on the driveway.",
     "status": "Permit Issued",
     "action": "General Construction",
-    "scope": "Micro / Routine",
-    "contractor": "GC Attached"
-  },
-  {
-    "id": "26TMP-021345",
-    "date": "11/25/2026",
-    "address": "617 18th St 101",
-    "zip": "Unknown",
-    "event": "Residential Combo",
-    "description": "CONVERT 2 (E) DETACHED GARAGES TO 2 (N) 2-STORY ADU'S (ADU 1 = 960 SF W/ 63 SF BALCONY & 499 ROOF DECK / ADU 2 = 960 SF W/ 63 SF BALCONY & 499 SF ROOF DECK) ***ADDRESS REQUEST TO PLANNING REQUIRED*** ***NEED SOLAR PERMIT ISSUED BEFORE FRAMING***",
-    "status": "Permit Issued",
-    "action": "ADU Investor Lead",
     "scope": "Micro / Routine",
     "contractor": "GC Attached"
   },
@@ -4158,54 +4170,6 @@
     "zip": "Unknown",
     "event": "Residential Combo",
     "description": "VOLUNTARY FOUNDATION SEISMIC RETROFIT PER LADBS STANDARD PLAN#1 USING DETAIL #7.",
-    "status": "Permit Issued",
-    "action": "General Construction",
-    "scope": "Micro / Routine",
-    "contractor": "GC Attached"
-  },
-  {
-    "id": "26TMP-020636",
-    "date": "11/14/2026",
-    "address": "9152 Elva Cir",
-    "zip": "Unknown",
-    "event": "Residential Combo",
-    "description": "shear wall repair",
-    "status": "Permit Issued",
-    "action": "General Construction",
-    "scope": "Micro / Routine",
-    "contractor": "GC Attached"
-  },
-  {
-    "id": "26TMP-020635",
-    "date": "11/14/2026",
-    "address": "Huntington Beach, CA",
-    "zip": "Unknown",
-    "event": "Residential Combo",
-    "description": "",
-    "status": "Permit Issued",
-    "action": "General Construction",
-    "scope": "Micro / Routine",
-    "contractor": "GC Attached"
-  },
-  {
-    "id": "E2026-008595",
-    "date": "11/14/2026",
-    "address": "19645 Dearborne Cir",
-    "zip": "Unknown",
-    "event": "Residential Electrical",
-    "description": "(N) LEVEL-2 EV CHARGER W/ 50 AMP CIRCUIT AT GARAGE",
-    "status": "Permit Issued",
-    "action": "General Construction",
-    "scope": "Micro / Routine",
-    "contractor": "GC Attached"
-  },
-  {
-    "id": "B2026-008594",
-    "date": "11/14/2026",
-    "address": "16931 Bolsa Chica St",
-    "zip": "Unknown",
-    "event": "Commercial and Industrial Building",
-    "description": "CELL SITE MODIFICATION: REPLACE (3) ANTENNAS & (3) RRUS AT (E) CHURCH TOWER (WP-2026-012) ***VERIZON***",
     "status": "Permit Issued",
     "action": "General Construction",
     "scope": "Micro / Routine",
