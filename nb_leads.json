@@ -83,24 +83,6 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "E2026-0948",
-        "Applied_Date": "11/28/2026",
-        "Status": "Issued",
-        "Address": "639 VISTA BONITA NEWPORT BEACH CA 92660",
-        "Description": "Upgrade main electrical panel from 100a to 200a"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "E2026-0949",
-        "Applied_Date": "11/28/2026",
-        "Status": "Issued",
-        "Address": "421 TUSTIN AVE NEWPORT BEACH CA 92663",
-        "Description": "SFR \u2013 Install one temporary construction power pole with meter socket, electrical service panel, grounding system, circuit breakers, and GFCI-protected receptacles at 421 Tustin Avenue, Newport Beach. Temporary electrical service is for jobsite operations associated with the existing approved demolition permit. Request electrical inspection and utility service release to Southern California Edison (SCE)."
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
         "Record_Number": "E2026-0950",
         "Applied_Date": "11/29/2026",
         "Status": "Issued",
@@ -524,15 +506,6 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "HE2026-0088",
-        "Applied_Date": "11/28/2026",
-        "Status": "Cancelled",
-        "Address": "WEST ANCHORAGE CA",
-        "Description": "Move a mooring ball please"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
         "Record_Number": "HE2026-0089",
         "Applied_Date": "12/01/2026",
         "Status": "Cancelled",
@@ -726,6 +699,15 @@
         "Applied_Date": "12/04/2026",
         "Status": "Approved",
         "Address": "1 CITYWIDE PROJECT NEWPORT BEACH CA 92660",
+        "Description": "Renewing existing certification."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "NB2026-0135",
+        "Applied_Date": "12/05/2026",
+        "Status": "Applied",
+        "Address": "",
         "Description": "Renewing existing certification."
     },
     {
@@ -1501,6 +1483,15 @@
         "Status": "Applied",
         "Address": "5000 PARK NEWPORT DR NEWPORT BEACH CA 92660",
         "Description": "DEF SUB #2 - INTERIOR STEEL STAIRS"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "REV2026-2235",
+        "Applied_Date": "12/05/2026",
+        "Status": "Applied",
+        "Address": "705 NARCISSUS AVE NEWPORT BEACH CA 92625",
+        "Description": "Add one head on second floor of unit B in hallway. Re-calculated systems to actual home pressure (75psi)"
     },
     {
         "City": "Newport Beach",
@@ -2833,6 +2824,24 @@
         "Status": "Applied",
         "Address": "25 CAMBRIA DR NEWPORT BEACH CA 92625",
         "Description": "NEW 1-STORY SINGLE FAMILY RESIDENCE First Floor Area: 4433 SF Garage Area: 722 SF"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3180",
+        "Applied_Date": "12/05/2026",
+        "Status": "Applied",
+        "Address": "21 LOCHMOOR LN NEWPORT BEACH CA 92660",
+        "Description": "1ST FLOOR, 116 SF ADDITION \u00b7NEW LAUNDRY & WALK-IN PANTRY. \u00b7RENOVATION OF THE EXISTING KITCHEN. \u00b7RENOVATION OF THE EXISTING LIVING / DINING AREAS. \u00b7RENOVATION OF THE EXISTING GUEST BEDROOM SUITE. \u00b7NEW OFFICE & PARLOR ROOM. 2ND FLOOR, 80 SF ADDITION \u00b7RENOVATION OF THE EXISTING MASTER SUITE. \u00b7NEW EXERCISE ROOM & SITTING ROOM AREAS. \u00b7RAISE DORMER ROOF AT NEW BONUS ROOM / BATHROOM AREA. \u00b7RENOVATION OF ALL THE EXISTING BATHROOMS. \u00b7NEW LOCATION OF THE ELEVATOR."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3181",
+        "Applied_Date": "12/05/2026",
+        "Status": "Applied",
+        "Address": "24 NARBONNE NEWPORT BEACH CA 92660",
+        "Description": "addition 0f 77.5 Sf and remodeling of 2634 sf, including all bath rooms and kitchen,raising the dining room ceiling and installing 12'x8' folding door,remodeling of living room,dining room,master bed room and walk-in closets,remodeling of reteat room(upper floor) remodeling the bar in recreation room. stucco finish over all river stones on exterior elevation and painting the existing stucco. replacing all (E) doors and windows within their rough openings and adding few new ones which marked new on elevation sheet. installation of new fire sprinkler NFPA-13D system under separate permit."
     },
     {
         "City": "Newport Beach",

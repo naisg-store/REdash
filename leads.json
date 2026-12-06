@@ -1,5 +1,41 @@
 [
   {
+    "id": "26TMP-021775",
+    "date": "12/05/2026",
+    "address": "8452 Compton Dr",
+    "zip": "Unknown",
+    "event": "Residential Plumbing",
+    "description": "Replacement of existing gas storage-tank water heater with a Rinnai RX199iN natural gas tankless water heater in the existing location, including necessary gas and water connections, exhaust venting and condensate drainage",
+    "status": "Permit Issued",
+    "action": "General Construction",
+    "scope": "Micro / Routine",
+    "contractor": "GC Attached"
+  },
+  {
+    "id": "E2026-009054",
+    "date": "12/05/2026",
+    "address": "16591 Greenview Ln",
+    "zip": "Unknown",
+    "event": "Residential Electrical",
+    "description": "Upgrade main panel form 100a to 200a. Edison meter spot has been approved",
+    "status": "Permit Issued",
+    "action": "General Construction",
+    "scope": "Micro / Routine",
+    "contractor": "GC Attached"
+  },
+  {
+    "id": "O2026-009053",
+    "date": "12/05/2026",
+    "address": "21058 Pacific Coast Hwy 100",
+    "zip": "Unknown",
+    "event": "Certificate of Occupancy",
+    "description": "Provide combination of beauty services including hair cutting, styling and coloring. In addition, makeup application and nail care enhancement services.",
+    "status": "Permit Issued",
+    "action": "Major Remodel / Flipper",
+    "scope": "Heavy Capital",
+    "contractor": "GC Attached"
+  },
+  {
     "id": "26TMP-021758",
     "date": "12/04/2026",
     "address": "Huntington Beach, CA",
@@ -3129,42 +3165,6 @@
     "status": "Permit Issued",
     "action": "General Construction",
     "scope": "Micro / Routine",
-    "contractor": "GC Attached"
-  },
-  {
-    "id": "C2026-008811",
-    "date": "11/21/2026",
-    "address": "6961 Via Angelina Dr",
-    "zip": "Unknown",
-    "event": "Residential Combo",
-    "description": "***V2026-002843***(N) GLASS GUARD RAIL AT (E) STAIRCASE; R/R WINDOWS & BIFOLD DOOR AT KITCHEN/LIVING RM; (N) WINDOW AT 2ND FL HALLWAY; REPAIR CELING JOIST UNDER 2ND FL BATHROOM SHOWERS ***5 BEDS & 3 BATHS***",
-    "status": "Permit Issued",
-    "action": "General Construction",
-    "scope": "Mid-Scale",
-    "contractor": "GC Attached"
-  },
-  {
-    "id": "E2026-008809",
-    "date": "11/21/2026",
-    "address": "9301 La Jolla Cir",
-    "zip": "Unknown",
-    "event": "Residential Electrical",
-    "description": "(N) 50 AMP EV CHARGER (14-50 NEMA PLUB) IN GARAGE W/ 200 AMP PANEL UPGRADE ***CONTRACTOR TO BE ONSITE FOR ELEC PANEL INSPECTION*** ***REFER TO STAINLESS STEEL GROUND ROD REQUIREMENT PER HBMC 17.48.040*** ***LATH INSPECTION REQUIRED PRIOR TO FINAL****",
-    "status": "Permit Issued",
-    "action": "General Construction",
-    "scope": "Micro / Routine",
-    "contractor": "GC Attached"
-  },
-  {
-    "id": "B2026-008808",
-    "date": "11/21/2026",
-    "address": "17402 Lido Ln",
-    "zip": "Unknown",
-    "event": "Residential Re-roof",
-    "description": "TEAR OFF EXISTING ROOF; REPLACE SHEATHING AS NEEDED, RE-ROOF W/ NEW GAF COMP SINGLE (4:12 ROOF SLOPE), 33 SQS, 2 LBS/SF ***MANUFACTURER'S SPEC SHEET TO BE ON SITE.***",
-    "status": "Permit Issued",
-    "action": "General Construction",
-    "scope": "Heavy Capital",
     "contractor": "GC Attached"
   }
 ]
