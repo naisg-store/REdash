@@ -2,42 +2,6 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "DH2026-0444",
-        "Applied_Date": "12/03/2026",
-        "Status": "Applied",
-        "Address": "1430 LINCOLN LN NEWPORT BEACH CA 92660",
-        "Description": "SFR ADD 609 SF AND REMODEL 2572 SF"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "DH2026-0445",
-        "Applied_Date": "12/03/2026",
-        "Status": "Applied",
-        "Address": "510 DAHLIA AVE NEWPORT BEACH CA 92625",
-        "Description": "SFR - REPLACE DECK AND EXTERIOR STAIRS (107 SF)"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "DH2026-0446",
-        "Applied_Date": "12/03/2026",
-        "Status": "Applied",
-        "Address": "2007 PORT PROVENCE PL NEWPORT BEACH CA 92660",
-        "Description": "SFR CONVERT ATTACHED PATIO TO JADU 428 SF, DRAINAGE"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "DH2026-0447",
-        "Applied_Date": "12/04/2026",
-        "Status": "Applied",
-        "Address": "418 VISTA TRUCHA NEWPORT BEACH CA 92660",
-        "Description": "ATT SFR INTERIOR REMODEL 991 SF, CHANGE OUT WINDOWS AND DOORS"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
         "Record_Number": "DH2026-0448",
         "Applied_Date": "12/06/2026",
         "Status": "Applied",
@@ -137,38 +101,11 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "E2026-0963",
-        "Applied_Date": "12/03/2026",
-        "Status": "Final",
-        "Address": "1106 GOLDENROD AVE NEWPORT BEACH CA 92625",
-        "Description": "TPP"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "E2026-0964",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "531 SEAWARD RD NEWPORT BEACH CA 92625",
-        "Description": "TPP"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "E2026-0965",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "1821 PORT SEABOURNE WAY NEWPORT BEACH CA 92660",
-        "Description": "SFR backyard and garage electrical: New 125A copper feeder in underground conduit (trench) from main panel to existing pool subpanel. New circuits: (1) 240V umbrella heater circuit with (1) 120V GFCI utility receptacle at umbrella; (1) sauna receptacle; (1) awning motor receptacle; (3) new recessed lights in garage with timer switch."
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "E2026-0966",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "2807 CASSIA ST NEWPORT BEACH CA 92660",
-        "Description": "Upgrade main electrical panel to 200A and install 60A Tesla Wall Connector (level 2 hardwired EV charger)."
+        "Record_Number": "DH2026-0459",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "150 NEWPORT CENTER DR NEWPORT BEACH CA 92660",
+        "Description": "COMM - NEW PARKING LOT INCLUDING SOILS REMEDIATION AND PRECISE GRADING"
     },
     {
         "City": "Newport Beach",
@@ -283,7 +220,7 @@
         "Category": "Permit",
         "Record_Number": "E2026-0979",
         "Applied_Date": "12/08/2026",
-        "Status": "Issued",
+        "Status": "Final",
         "Address": "1550 CROWN DR N NEWPORT BEACH CA 92625",
         "Description": "COMM ELEC - REPLACE (2) EXTERIOR SECURITY LIGHTS"
     },
@@ -301,7 +238,7 @@
         "Category": "Permit",
         "Record_Number": "E2026-0981",
         "Applied_Date": "12/09/2026",
-        "Status": "Applied",
+        "Status": "Issued",
         "Address": "503 LARKSPUR AVE NEWPORT BEACH CA 92625",
         "Description": "Installing 200amp 120/240v 1 Phase 4 Clip O/H Meter"
     },
@@ -407,47 +344,11 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "FC2026-0180",
-        "Applied_Date": "12/03/2026",
+        "Record_Number": "E2026-0993",
+        "Applied_Date": "12/11/2026",
         "Status": "Issued",
-        "Address": "3100 BALBOA BLVD NEWPORT BEACH CA 92663",
-        "Description": "COMM- INSTALL FIRE SPRINKLERS FOR METAL LOADING CANOPY \"PAVILIONS\" XC2026-0129"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "FC2026-0181",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "104 MAIN ST NEWPORT BEACH CA 92661",
-        "Description": "COMM FIRE SPRINKLER SYSTEM 24 HEADS \"BALBOA SHORE STORE\" (XC2025-5009)"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "FC2026-0182",
-        "Applied_Date": "12/04/2026",
-        "Status": "Plan Check Applied",
-        "Address": "2810 JAMBOREE RD NEWPORT BEACH CA 92660",
-        "Description": "COMM FIRE ALARM SYSTEM 282 DEVICES"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "FC2026-0183",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "100 BAYVIEW CIR Unit: 550 NEWPORT BEACH CA 92660",
-        "Description": "COMM FIRE SPRINKLER TI - 5 HEADS \"KERRIGAN\" XC2026-0438"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "FC2026-0184",
-        "Applied_Date": "12/04/2026",
-        "Status": "Final",
-        "Address": "610 NEWPORT CENTER DR Unit: 250 NEWPORT BEACH CA 92660",
-        "Description": "COMM TI FIRE SPRINKLERS 2 HEADS \"BEACON POINT\" XC2026-0483"
+        "Address": "1906 TERESITA LN NEWPORT BEACH CA 92660",
+        "Description": "Panel upgrade from 100 amps to 200 amps and ChargePoint NEMA plug EV charger installation."
     },
     {
         "City": "Newport Beach",
@@ -457,6 +358,15 @@
         "Status": "Applied",
         "Address": "3333 COAST HWY W NEWPORT BEACH CA 92663",
         "Description": "COMMERCIAL INSTALLATION OF FIRE ALARM SYSTEM W/17 DEVICES."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "FC2026-0186",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "510 SUPERIOR AVE NEWPORT BEACH CA 92663",
+        "Description": "Fire alarm T/I of 2nd floor, suite200G."
     },
     {
         "City": "Newport Beach",
@@ -490,7 +400,7 @@
         "Category": "Permit",
         "Record_Number": "FR2026-0252",
         "Applied_Date": "12/08/2026",
-        "Status": "Plan Check Approved",
+        "Status": "Issued",
         "Address": "1801 BERYL LN NEWPORT BEACH CA 92660",
         "Description": "SFR FIRE SPRINKLER SYSTEM 2 HEADS (XR2026-2355)"
     },
@@ -517,99 +427,9 @@
         "Category": "Permit",
         "Record_Number": "FR2026-0255",
         "Applied_Date": "12/10/2026",
-        "Status": "Issued",
+        "Status": "Plan Check Approved",
         "Address": "608 SEAWARD RD NEWPORT BEACH CA 92625",
         "Description": "SFR - INSTALL (51) FIRE SPRINKLER HEADS (XR2025-2649)"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "H2026-0737",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "221 NARCISSUS AVE NEWPORT BEACH CA 92625",
-        "Description": "80K BTUS Furnace Changeout in the Closet"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "H2026-0738",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "1000 WHITE SAILS WAY NEWPORT BEACH CA 92625",
-        "Description": "MECH - INSTALL (1) GROUND MOUNTED HEAT PUMPS AND (1) AIR HANDLER ***TIMERS PROHIBITED ON HEAT PUMPS***"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "H2026-0739",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "117 ONYX AVE NEWPORT BEACH CA 92662",
-        "Description": "Install a new gas valve and new gas flex connector, and reconnect the gas line using proper fittings, sediment trap/drip leg, and shutoff valve, then leak-test all gas connections. Install new flue vent pipes and verify proper slope, clearance, support, and safe exhaust discharge. Install a new cord pigtail for the electrical power connection and connect the low-voltage thermostat wiring to the new furnace. Verify proper furnace clearances from combustible materials and confirm attic installation requirements are met. Install or verify the emergency safety switch/service switch near the furnace as required. No condensate drain is required: the new AC Pro furnace is an 80% efficiency model, which does not produce condensate. Start up the new furnace and test ignition, blower motor, gas pressure, flame sensor, pressure switch, and safety controls. Check temperature rise, airflow, venting draft, and overall heating performance. Test all safety limit switches and confirm the furnace shuts down properly under abnormal conditions. Verify thermostat operation and confirm the system cycles on and off correctly. Clean work area, remove debris, and provide customer with basic operation and maintenance recommendations. Final inspection and commissioning to ensure the new furnace is operating safely, efficiently, and according to manufacturer specifications. Included with the new furnace: new flue vent pipes, new gas flex connector, new gas valve, new cord pigtail, and new furnace stand. Includes city permits and new thermostat Ventstar 1700 series AC Pro: B80UR602V3AX"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "H2026-0740",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "1552 PEGASUS ST NEWPORT BEACH CA 92660",
-        "Description": "MECH - INSTALL (1) GROUND MOUNTED AC UNIT ***TIMER REQUIRED***"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "H2026-0741",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "94 SIDNEY BAY DR NEWPORT BEACH CA 92657",
-        "Description": "MECH - INSTALL (2) HEAT PUMPS WITH (2) DISCONNECTS, (2) COILS, AND (2) FURNACES ***TIMERS PROHIBITED ON HEAT PUMPS***"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "H2026-0742",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "12 CRUISERS BLUFF NEWPORT BEACH CA 92657",
-        "Description": "MECH - INSTALL (1) AC UNIT, (1) COIL, AND (1) DISCONNECT"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "H2026-0743",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "1824 PORT STANHOPE PL NEWPORT BEACH CA 92660",
-        "Description": "SFR REPLACE EXISTING 100K BTUS FURNACE IN GARAGE"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "H2026-0744",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "10 SWIFT CT NEWPORT BEACH CA 92663",
-        "Description": "MECH - INSTALL (1) HEAT PUMP AND (1) DUCT, (1) FURNACE ***TIMERS PROHIBITED ON HEAT PUMPS***"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "H2026-0745",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "324 APOLENA AVE NEWPORT BEACH CA 92662",
-        "Description": "MECH - INSTALL (1) HEAT PUMP, (1) AIR HANDLER, AND (1) AC DISCONNECT ***TIMERS PROHIBITED ON HEAT PUMPS***"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "H2026-0746",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "1115 BERKSHIRE LN NEWPORT BEACH CA 92660",
-        "Description": "MECH - INSTALL (1) HEAT PUMP, (1) FURNACE, (1) AC DISCONNECT, AND RELATED DUCTS ***TIMERS PROHIBITED ON HEAT PUMPS***"
     },
     {
         "City": "Newport Beach",
@@ -673,15 +493,6 @@
         "Status": "Issued",
         "Address": "4 SAWGRASS DR NEWPORT BEACH CA 92660",
         "Description": "SFR Replace existing FAU with new, like for like 80k BTU FAU in same attic location."
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "H2026-0754",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "1552 PEGASUS ST NEWPORT BEACH CA 92660",
-        "Description": "MECH - INSTALL (1) GROUND MOUNTED HEAT PUMP, TAMPER-RESISTANT CAP REQUIRED, (TIMER PROHIBITED ON HEAT PUMP)"
     },
     {
         "City": "Newport Beach",
@@ -767,20 +578,65 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "HE2026-0090",
-        "Applied_Date": "12/03/2026",
+        "Record_Number": "H2026-0764",
+        "Applied_Date": "12/11/2026",
         "Status": "Issued",
-        "Address": "East Anchorage CA",
-        "Description": "Annual Christmas Boat Parade Raft-up of 3 Boats in West Anchorage"
+        "Address": "42 BAYCREST CT NEWPORT BEACH CA 92660",
+        "Description": "MECH - REPLACE A/C UNIT @ THE SIDE YARD, TAMPER RESISTANT CAP REQ"
     },
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "MT2026-0172",
-        "Applied_Date": "12/03/2026",
+        "Record_Number": "M2026-0108",
+        "Applied_Date": "12/11/2026",
+        "Status": "Plan Check Applied",
+        "Address": "406 38TH ST NEWPORT BEACH CA 92663",
+        "Description": "SFR EMERGENCY SEA WALL EXTENSION - RAISE SEAWALL 30\", EXTEND DIVIDE WALL"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "M2026-0109",
+        "Applied_Date": "12/11/2026",
+        "Status": "Plan Check Applied",
+        "Address": "408 38TH ST NEWPORT BEACH CA 92663",
+        "Description": "SFR EMERGENCY SEA WALL EXTENSION - RAISE SEAWALL, PLANTER WALL, AND NEW STAIR"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "M2026-0110",
+        "Applied_Date": "12/11/2026",
+        "Status": "Plan Check Applied",
+        "Address": "310 FERNANDO ST NEWPORT BEACH CA 92661",
+        "Description": "MFR - EMERGENCY SEA WALL EXTENSION 18\" X 200 LF"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "M2026-0111",
+        "Applied_Date": "12/11/2026",
         "Status": "Applied",
-        "Address": "D-039 CA",
-        "Description": ""
+        "Address": "824 HARBOR ISLAND DR NEWPORT BEACH CA 92660",
+        "Description": "SFR - R/R (3) PIPE PILES"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "M2026-0112",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "18 BALBOA COVES NEWPORT BEACH CA 92663",
+        "Description": "SFR - R/R DECKING ON FLOATING DOCK, GANGWAY AND PIER W/ NEW TREX DECKING"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "M2026-0113",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "914 BALBOA BLVD E NEWPORT BEACH CA 92661",
+        "Description": "SFR - R/R CONCRETE PILE ONLY"
     },
     {
         "City": "Newport Beach",
@@ -790,33 +646,6 @@
         "Status": "Issued",
         "Address": "S-002 CA",
         "Description": ""
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "N2026-0473",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "212 MARIGOLD AVE NEWPORT BEACH CA 92625",
-        "Description": "install new 4\" lateral cleanout, 1 curb drain, new underground socal edison electrical services"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "N2026-0474",
-        "Applied_Date": "12/04/2026",
-        "Status": "Applied",
-        "Address": "2245 ARALIA ST NEWPORT BEACH CA 92660",
-        "Description": "pothole to repair damaged conduit"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "N2026-0475",
-        "Applied_Date": "12/04/2026",
-        "Status": "Withdrawn",
-        "Address": "510 35TH ST NEWPORT BEACH CA 92663",
-        "Description": "cut sidewalk to install gas meter and line"
     },
     {
         "City": "Newport Beach",
@@ -841,7 +670,7 @@
         "Category": "Permit",
         "Record_Number": "N2026-0478",
         "Applied_Date": "12/07/2026",
-        "Status": "Applied (Online)",
+        "Status": "Issued",
         "Address": "2 INVERNESS LN NEWPORT BEACH CA 92660",
         "Description": "New sewer cleanout per STD-406 (XR2026-0361)"
     },
@@ -938,33 +767,6 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "NB2026-0132",
-        "Applied_Date": "12/03/2026",
-        "Status": "Approved",
-        "Address": "1 CITYWIDE PROJECT NEWPORT BEACH CA 92660",
-        "Description": "1"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "NB2026-0133",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "1 CITYWIDE PROJECT NEWPORT BEACH CA 92660",
-        "Description": "2. Renewing existing certification."
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "NB2026-0134",
-        "Applied_Date": "12/04/2026",
-        "Status": "Approved",
-        "Address": "1 CITYWIDE PROJECT NEWPORT BEACH CA 92660",
-        "Description": "Renewing existing certification."
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
         "Record_Number": "NB2026-0135",
         "Applied_Date": "12/05/2026",
         "Status": "Applied",
@@ -983,11 +785,11 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "P2026-1447",
-        "Applied_Date": "12/03/2026",
+        "Record_Number": "NB2026-0137",
+        "Applied_Date": "12/11/2026",
         "Status": "Issued",
-        "Address": "115 VIA JUCAR NEWPORT BEACH CA 92663",
-        "Description": "Gas line to pool heater and to fireplace per approved plans"
+        "Address": "1 CITYWIDE PROJECT NEWPORT BEACH CA 92660",
+        "Description": "Welding Inspector"
     },
     {
         "City": "Newport Beach",
@@ -1048,7 +850,7 @@
         "Category": "Permit",
         "Record_Number": "P2026-1454",
         "Applied_Date": "12/10/2026",
-        "Status": "Applied",
+        "Status": "Issued",
         "Address": "1805 SHERINGTON PL Unit: U 308 NEWPORT BEACH CA 92663",
         "Description": "PLMB - R/R & DRAINLINE & P-TRAP FOR BATHTUB"
     },
@@ -1057,54 +859,18 @@
         "Category": "Permit",
         "Record_Number": "P2026-1455",
         "Applied_Date": "12/10/2026",
-        "Status": "Applied",
+        "Status": "Issued",
         "Address": "1805 SHERINGTON PL Unit: U 208 NEWPORT BEACH CA 92663",
         "Description": "PLMB - R/R & DRAINLINE & P-TRAP FOR BATHTUB"
     },
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "PI2026-1459",
-        "Applied_Date": "12/03/2026",
-        "Status": "Applied",
-        "Address": "510 DAHLIA AVE NEWPORT BEACH CA 92625",
-        "Description": "SFR - REPLACE DECK AND EXTERIOR STAIRS (107 SF)"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "PI2026-1460",
-        "Applied_Date": "12/03/2026",
-        "Status": "Approved",
-        "Address": "23 HILLSBOROUGH NEWPORT BEACH CA 92660",
-        "Description": "SFR (N) FIRE SPRINKLER SYSTEM W/ (72) HEADS. (XR2025-0533)"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "PI2026-1461",
-        "Applied_Date": "12/04/2026",
-        "Status": "Approved",
-        "Address": "1 SHADOWCAST NEWPORT BEACH CA 92657",
-        "Description": "SFR FIRE SPRINKLER SYSTEM 5 HEADS (XR2025-2852)"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "PI2026-1462",
-        "Applied_Date": "12/04/2026",
-        "Status": "Approved",
-        "Address": "1795 PORT CARLOW CIR NEWPORT BEACH CA 92660",
-        "Description": "SFR ADD 550 SF AND REMODEL 814 SF, NEW COVERED PATIO 427 SF, NEW COVERED FRONT PORCH 122 SF, DRAINAGE"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "PI2026-1463",
-        "Applied_Date": "12/04/2026",
-        "Status": "Approved",
-        "Address": "1001 SANDCASTLE DR NEWPORT BEACH CA 92625",
-        "Description": "SFR (N) SITE WALL & RETAINING WALL 183 LF X 4.5' HIGH"
+        "Record_Number": "P2026-1456",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "709 CAMEO HIGHLANDS DR NEWPORT BEACH CA 92625",
+        "Description": "SFR - R/R 120' OF MAIN GAS LINE"
     },
     {
         "City": "Newport Beach",
@@ -1237,7 +1003,7 @@
         "Category": "Permit",
         "Record_Number": "PI2026-1478",
         "Applied_Date": "12/09/2026",
-        "Status": "Applied",
+        "Status": "Approved",
         "Address": "500 NEWPORT CENTER DR NEWPORT BEACH CA 92660",
         "Description": "COMM FIRE ALARM TI W/ (10) DEVICES FOR \"CORIENT\". (XC2026-0387)"
     },
@@ -1345,7 +1111,7 @@
         "Category": "Permit",
         "Record_Number": "PI2026-1490",
         "Applied_Date": "12/10/2026",
-        "Status": "Applied",
+        "Status": "Approved",
         "Address": "1801 BERYL LN NEWPORT BEACH CA 92660",
         "Description": "SFR FIRE SPRINKLER SYSTEM 2 HEADS (XR2026-2355)"
     },
@@ -1370,20 +1136,56 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "PV2026-0357",
-        "Applied_Date": "12/03/2026",
-        "Status": "Plan Check Applied",
-        "Address": "2437 WINDWARD LN NEWPORT BEACH CA 92660",
-        "Description": "SFR (N) SOLAR PV SYSTEM 9.24 KW W/ (22) MODULES. INSTALL ENERGY STORAGE SYSTEM W/ (2) BATTERIES 27 KWH"
+        "Record_Number": "PI2026-1493",
+        "Applied_Date": "12/10/2026",
+        "Status": "Applied",
+        "Address": "25 LANDPORT NEWPORT BEACH CA 92660",
+        "Description": "SFR SOLAR PV ENERGY STORAGE SYSTEM 27 KW (2)"
     },
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "PV2026-0358",
-        "Applied_Date": "12/04/2026",
-        "Status": "Plan Check Applied",
-        "Address": "201 MORNING CANYON RD NEWPORT BEACH CA 92625",
-        "Description": "SFR SOLAR PV SYSTEM 3.680 KW, 8 MODULES"
+        "Record_Number": "PI2026-1495",
+        "Applied_Date": "12/10/2026",
+        "Status": "Approved",
+        "Address": "8 SURFSPRAY BLUFF NEWPORT BEACH CA 92657",
+        "Description": "SFR FIRE SPRINKLER ALT - ADD (2) HEADS TO (E) SYSTEM. (XR2025-3177)"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "PI2026-1496",
+        "Applied_Date": "12/10/2026",
+        "Status": "Applied",
+        "Address": "1434 SANTIAGO DR NEWPORT BEACH CA 92660",
+        "Description": "SFR -ADD 481 SF AND REMODEL 1600 SF, REPLACE ALL WINDOWS AND DOORS, REPLACE EXTERIOR STUCCO WITH VERTICAL SIDING"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "PI2026-1497",
+        "Applied_Date": "12/11/2026",
+        "Status": "Void",
+        "Address": "2120 MIRAMAR DR NEWPORT BEACH CA 92661",
+        "Description": "SFR SITE WALL 4' X 30'"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "PI2026-1498",
+        "Applied_Date": "12/11/2026",
+        "Status": "Void",
+        "Address": "2120 MIRAMAR DR NEWPORT BEACH CA 92661",
+        "Description": "SFR SITE WALL 4' X 30'"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "PI2026-1499",
+        "Applied_Date": "12/11/2026",
+        "Status": "Approved",
+        "Address": "2120 MIRAMAR DR NEWPORT BEACH CA 92661",
+        "Description": "NEW SFR W/ ATTACHED GARAGE 2883 SF & 414 SF"
     },
     {
         "City": "Newport Beach",
@@ -1492,78 +1294,6 @@
         "Status": "Plan Check Applied",
         "Address": "1580 MONROVIA AVE NEWPORT BEACH CA 92663",
         "Description": "NEW CONSTRUCTION INSTALLATION OF ROOF MOUNT PHOTOVOLTAIC SYSTEMS FOR EACH UNIT, INCLUDING A NEW IQ COMBINER IN UNIT GARAGES. TOWNHOMES 2.64kW - (6) MODULES & MICROINVERTERS 51 UNITS"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "REV2026-2227",
-        "Applied_Date": "12/03/2026",
-        "Status": "Cancelled",
-        "Address": "11 LOCHMOOR LN NEWPORT BEACH CA 92660",
-        "Description": "NEW SFR W/ SUBTERRANEAN GARAGE 10292 SF & 4833 SF AND JADU 597 SF"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "REV2026-2228",
-        "Applied_Date": "12/03/2026",
-        "Status": "Slipsheeted",
-        "Address": "610 NEWPORT CENTER DR NEWPORT BEACH CA 92660",
-        "Description": "REV 1 - DELTA 11 - ELECTRICAL REVISIONS"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "REV2026-2229",
-        "Applied_Date": "12/03/2026",
-        "Status": "Applied",
-        "Address": "500 NEWPORT CENTER DR NEWPORT BEACH CA 92660",
-        "Description": "REV 1 - DELTA 12 - ELECTRICAL REVISIONS"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "REV2026-2230",
-        "Applied_Date": "12/03/2026",
-        "Status": "Applied",
-        "Address": "620 NEWPORT CENTER DR NEWPORT BEACH CA 92660",
-        "Description": "REV 1 - DELTA 11 - ELECTRICAL REVISIONS"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "REV2026-2231",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "2297 LA LINDA CT NEWPORT BEACH CA 92660",
-        "Description": "REV 3 DELTA 5 - STRUCTURAL CHANGE"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "REV2026-2232",
-        "Applied_Date": "12/04/2026",
-        "Status": "Applied",
-        "Address": "1507 DOROTHY LN NEWPORT BEACH CA 92660",
-        "Description": "SFR DETACHED ADU 474 SF"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "REV2026-2233",
-        "Applied_Date": "12/04/2026",
-        "Status": "Slipsheeted",
-        "Address": "1206 BERKSHIRE LN NEWPORT BEACH CA 92660",
-        "Description": "REV 2 DELTA 2 - UPDATE POOL COVER VAULT DETAIL"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "REV2026-2234",
-        "Applied_Date": "12/04/2026",
-        "Status": "Applied",
-        "Address": "5000 PARK NEWPORT DR NEWPORT BEACH CA 92660",
-        "Description": "DEF SUB #1 - INTERIOR STEEL STAIRS"
     },
     {
         "City": "Newport Beach",
@@ -1680,7 +1410,7 @@
         "Applied_Date": "12/07/2026",
         "Status": "Applied",
         "Address": "450 SANTA ANA AVE NEWPORT BEACH CA 92663",
-        "Description": "REV 1 - STRUCTURAL FIELD REVISIONS 5,6,7,8,9"
+        "Description": "REV 1 - STRUCTURAL FIELD REVISIONS DELTAS 5,6,7,8,9"
     },
     {
         "City": "Newport Beach",
@@ -1964,6 +1694,96 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
+        "Record_Number": "REV2026-2280",
+        "Applied_Date": "12/10/2026",
+        "Status": "Applied",
+        "Address": "1007 MARINERS DR NEWPORT BEACH CA 92660",
+        "Description": "Removed 2 fire sprinklers."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "REV2026-2281",
+        "Applied_Date": "12/10/2026",
+        "Status": "Applied",
+        "Address": "2421 BUCKEYE ST NEWPORT BEACH CA 92660",
+        "Description": "DELTA B - ADD'L SCOPE: SHOW (N) BLOCKWALL ON PLAN - 6' HIGH MAX x 200 LF WITHIN THE PL"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "REV2026-2282",
+        "Applied_Date": "12/10/2026",
+        "Status": "Applied",
+        "Address": "2208 PACIFIC DR NEWPORT BEACH CA 92625",
+        "Description": "NEW SFR 3585 SF W/ JADU 285 SF & ATTACHED GARAGE 645 SF Architectural Revisions Delta 4 and Structural Revisions Delta 3"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "REV2026-2283",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "1714 STARLIGHT CIR NEWPORT BEACH CA 92660",
+        "Description": "updated title 24 calculation"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "REV2026-2284",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "3 CHADBOURNE CT NEWPORT BEACH CA 92660",
+        "Description": "Change master bedroom egress. update demo plan per field condition. Revise drainage plan. Minor electrical changes."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "REV2026-2285",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "707 NARCISSUS AVE NEWPORT BEACH CA 92625",
+        "Description": "ADDED 3 NEW FIRE SPRINKLERS."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "REV2026-2286",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "1350 GALAXY DR NEWPORT BEACH CA 92660",
+        "Description": "REV 1 DELTA 1 - UPDATE DRAINAGE PLAN"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "REV2026-2287",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "2316 PORT DURNESS PL NEWPORT BEACH CA 92660",
+        "Description": "REV 4 DELTA 9 - CHANGE WATER HEATER, REVISE WINDOW TO DOOR IN BEDROOM 2"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "REV2026-2288",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "500 EVENING STAR LN NEWPORT BEACH CA 92660",
+        "Description": "SFR (N) FIRE SPRINKLER SYSTEM W/ (27) HEADS & (1) RISER. (XR2026-1055)"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "REV2026-2290",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "10 KINGSPORT DR NEWPORT BEACH CA 92657",
+        "Description": "REV 2 DELTA 2 - RELOCATE POOL EQUIPMENT, DRAINAGE REVISION, ADD SCOPE: FULLY DEMO (E) POOL/SPA FOR NEW POOL/SPA, RELCATE POOL (U2026-0976)"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
         "Record_Number": "RW2026-0036",
         "Applied_Date": "12/07/2026",
         "Status": "Issued",
@@ -2000,24 +1820,6 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "S2026-0198",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "262 COLTON ST NEWPORT BEACH CA 92663",
-        "Description": "SFR - (N) ABOVE GROUND PREFAB SPA"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "S2026-0199",
-        "Applied_Date": "12/03/2026",
-        "Status": "Plan Check Applied",
-        "Address": "1807 PORT MANLEIGH PL NEWPORT BEACH CA 92660",
-        "Description": "SFR - (N) POOL AND SPA W/2' RAISED WATER WALL"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
         "Record_Number": "S2026-0200",
         "Applied_Date": "12/08/2026",
         "Status": "Void",
@@ -2045,155 +1847,11 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "SC2026-2005",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "615 MARIGOLD AVE NEWPORT BEACH CA 92625",
-        "Description": "DUMPSTER"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2006",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "1402 OCEAN FRONT W NEWPORT BEACH CA 92661",
-        "Description": "CRANE"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2007",
-        "Applied_Date": "12/03/2026",
-        "Status": "Withdrawn",
-        "Address": "3300 NEWPORT BLVD NEWPORT BEACH CA 92663",
-        "Description": "Close off one public parking spot in front of Kaiya Restaurant at Lido House on 32nd Street and Newport Blvd for an event."
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2008",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "5601 SEASHORE DR NEWPORT BEACH CA 92663",
-        "Description": "DUMPSTER"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2009",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "5601 SEASHORE DR NEWPORT BEACH CA 92663",
-        "Description": "TEMP FENCING BEHIND THE BIKE LANES"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2010",
-        "Applied_Date": "12/03/2026",
-        "Status": "Withdrawn",
-        "Address": "1400 HAVEN PL NEWPORT BEACH CA 92663",
-        "Description": "Working street parking permit"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2011",
-        "Applied_Date": "12/03/2026",
-        "Status": "Final",
-        "Address": "515 GOLDENROD AVE NEWPORT BEACH CA 92625",
-        "Description": "MATERIAL DELIVERY/CONCRETE POUR"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2012",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "1540 OCEAN FRONT E NEWPORT BEACH CA 92661",
-        "Description": "Scaffolding within alley right of way."
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2013",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "1507 SEACREST DR NEWPORT BEACH CA 92625",
-        "Description": "DUMPSTER"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2014",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "2012 WINDWARD LN NEWPORT BEACH CA 92660",
-        "Description": "DUMPSTER"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2015",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "1800 CORAL PL NEWPORT BEACH CA 92663",
-        "Description": "POD"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2016",
-        "Applied_Date": "12/04/2026",
-        "Status": "Final",
-        "Address": "601 JASMINE AVE NEWPORT BEACH CA 92625",
-        "Description": "concrete pump"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2017",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "2427 MARGARET DR NEWPORT BEACH CA 92663",
-        "Description": "DUMPSTER"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2018",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "224 RUBY AVE NEWPORT BEACH CA 92662",
-        "Description": "DUMPSTER"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2019",
-        "Applied_Date": "12/04/2026",
-        "Status": "Final",
-        "Address": "404 CLUBHOUSE AVE NEWPORT BEACH CA 92663",
-        "Description": "CONCRETE POUR"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2020",
-        "Applied_Date": "12/04/2026",
-        "Status": "Final",
-        "Address": "413 POPPY AVE NEWPORT BEACH CA 92625",
-        "Description": "concrete pour"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "SC2026-2021",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "516 TUSTIN AVE NEWPORT BEACH CA 92663",
-        "Description": "DUMPSTER"
+        "Record_Number": "S2026-0203",
+        "Applied_Date": "12/11/2026",
+        "Status": "Plan Check Applied",
+        "Address": "1917 YACHT COLINIA NEWPORT BEACH CA 92660",
+        "Description": "NEW POOL AND SPA 306/39 SF"
     },
     {
         "City": "Newport Beach",
@@ -2281,7 +1939,7 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2031",
         "Applied_Date": "12/07/2026",
-        "Status": "Issued",
+        "Status": "Final",
         "Address": "503 LARKSPUR AVE NEWPORT BEACH CA 92625",
         "Description": "utility improvements (N2026-0106)"
     },
@@ -2290,7 +1948,7 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2032",
         "Applied_Date": "12/07/2026",
-        "Status": "Issued",
+        "Status": "Final",
         "Address": "3509 SEASHORE DR NEWPORT BEACH CA 92663",
         "Description": "crane"
     },
@@ -2308,7 +1966,7 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2034",
         "Applied_Date": "12/07/2026",
-        "Status": "Issued",
+        "Status": "Final",
         "Address": "115 26TH ST NEWPORT BEACH CA 92663",
         "Description": "material delivery"
     },
@@ -2353,7 +2011,7 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2039",
         "Applied_Date": "12/08/2026",
-        "Status": "Issued",
+        "Status": "Final",
         "Address": "111 CORAL AVE NEWPORT BEACH CA 92662",
         "Description": "MATERIAL DELIVERY"
     },
@@ -2407,7 +2065,7 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2045",
         "Applied_Date": "12/09/2026",
-        "Status": "Issued",
+        "Status": "Final",
         "Address": "3461 VIA LIDO NEWPORT BEACH CA 92663",
         "Description": "Dumpster on Via Lido"
     },
@@ -2452,9 +2110,9 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2050",
         "Applied_Date": "12/09/2026",
-        "Status": "Applied (Online)",
+        "Status": "Issued",
         "Address": "3708 PARK LN Unit: B NEWPORT BEACH CA 92663",
-        "Description": "Paving/concrete Restoration"
+        "Description": "Paving/concrete restoration for Gas Company main replacement work (N2026-0316)"
     },
     {
         "City": "Newport Beach",
@@ -2488,9 +2146,9 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2054",
         "Applied_Date": "12/10/2026",
-        "Status": "Applied (Online)",
+        "Status": "Issued",
         "Address": "215 FERNLEAF AVE NEWPORT BEACH CA 92625",
-        "Description": "Material drop off in back alleyway behind property."
+        "Description": "CONCRETE POUR"
     },
     {
         "City": "Newport Beach",
@@ -2524,18 +2182,162 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2058",
         "Applied_Date": "12/10/2026",
-        "Status": "Applied",
+        "Status": "Issued",
         "Address": "2518 WAVECREST DR NEWPORT BEACH CA 92625",
         "Description": "DUMPSTER"
     },
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "SEFD2026-0230",
-        "Applied_Date": "12/03/2026",
+        "Record_Number": "SC2026-2059",
+        "Applied_Date": "12/10/2026",
+        "Status": "Applied",
+        "Address": "3308 OCEAN BLVD NEWPORT BEACH CA 92625",
+        "Description": "CRANE TO LIFT GLASS PANELS"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SC2026-2060",
+        "Applied_Date": "12/11/2026",
         "Status": "Issued",
-        "Address": "2647 COAST HWY E NEWPORT BEACH CA 92625",
-        "Description": "Invite only event for Sherman Gardens Society Dinner on Wednesday December 9th at 6pm for approximately 60 guests. Hazeltine's catering will be setting up a remote cooking area in the parking lot. This is a repeat setup of the kitchen they used for the 10/3/26 Gala event."
+        "Address": "1303 BALBOA BLVD E NEWPORT BEACH CA 92661",
+        "Description": "SERVICE REPLACEMENT (N2026-0003)"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SC2026-2061",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "111 CORAL AVE NEWPORT BEACH CA 92662",
+        "Description": "(2) SERVICE INSTALLATIONS (N2026-0003)"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SC2026-2062",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "407 HELIOTROPE AVE NEWPORT BEACH CA 92625",
+        "Description": "SERVICE INSTALLATION (N2026--0003)"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SC2026-2063",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "302 SAPPHIRE AVE NEWPORT BEACH CA 92662",
+        "Description": "DEMOLITION ON PROPERTY."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SC2026-2064",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "1 PUBLIC ROW NB NEWPORT BEACH CA 92660",
+        "Description": "REPLACE BAD COMPONENTS IN VAULT (N2026-0002)"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SC2026-2065",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "1 PUBLIC ROW NB NEWPORT BEACH CA 92660",
+        "Description": "SWITCHING & GROUNDING (N2026-0002)"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SC2026-2066",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "1 PUBLIC ROW NB NEWPORT BEACH CA 92660",
+        "Description": "SWITCHING & GROUNDING (N2026-0002)"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SC2026-2067",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "1 PUBLIC ROW NB NEWPORT BEACH CA 92660",
+        "Description": "SWITCHING & GROUNDING (N2026-0002)"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SC2026-2068",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "1 PUBLIC ROW NB NEWPORT BEACH CA 92660",
+        "Description": "SWITCHING & GROUNDING (N2026-0002)"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SC2026-2069",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "513 GOLDENROD AVE NEWPORT BEACH CA 92625",
+        "Description": "MATERIAL DELIVERY"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SC2026-2070",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "117 ABALONE AVE NEWPORT BEACH CA 92662",
+        "Description": "CONCRETE POUR"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SC2026-2071",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "708 FERNLEAF AVE NEWPORT BEACH CA 92625",
+        "Description": "GAS SERVICE ABANDONMENT. SO CAL GAS BLANKET PERMIT WORK."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SC2026-2072",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "220 MARGUERITE AVE NEWPORT BEACH CA 92625",
+        "Description": "DUMPSTER"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SEBRSS2026-0278",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "3801 COAST HWY E NEWPORT BEACH CA 92625",
+        "Description": ""
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SEBRSS2026-0279",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "3801 COAST HWY E NEWPORT BEACH CA 92625",
+        "Description": ""
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SEBRSS2026-0280",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "3801 COAST HWY E NEWPORT BEACH CA 92625",
+        "Description": ""
     },
     {
         "City": "Newport Beach",
@@ -2578,90 +2380,18 @@
         "Category": "Permit",
         "Record_Number": "SEFD2026-0236",
         "Applied_Date": "12/09/2026",
-        "Status": "Pending",
+        "Status": "Issued",
         "Address": "1600 BALBOA BLVD W NEWPORT BEACH CA 92663",
         "Description": "28 Solar Flo Heaters for Annual Opening Night of the Boat Parade at Marina Park."
     },
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "U2026-0949",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "2121 COAST HWY E NEWPORT BEACH CA 92625",
-        "Description": "COMM - INSTL ILLUM MONUMENT SIGN \"COAST 2121 EAST COAST HWY\" 48.27-SF"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "U2026-0950",
-        "Applied_Date": "12/03/2026",
+        "Record_Number": "SERSS2026-0151",
+        "Applied_Date": "12/11/2026",
         "Status": "Applied",
-        "Address": "25 POINT LOMA DR NEWPORT BEACH CA 92625",
-        "Description": "NEW CONC RETAINING WALL ALONG SOUTH PL 5\u2019-0\u201d MAX x 75 LF ON CAISSONS (10). GAS/ELE TO BBQ"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "U2026-0951",
-        "Applied_Date": "12/03/2026",
-        "Status": "Applied",
-        "Address": "25 POINT LOMA DR NEWPORT BEACH CA 92625",
-        "Description": "SFR - NEW CMU RETAINING WALL AT FRONT 3\u2019-6\u201d MAX x 55 LF"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "U2026-0952",
-        "Applied_Date": "12/03/2026",
-        "Status": "Applied",
-        "Address": "2041 OCEAN BLVD NEWPORT BEACH CA 92661",
-        "Description": "SFR - TEMP SHORING FOR FOUNDATIONS AT SIDE YARD 3\u2019 MAX x 10 LF"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "U2026-0953",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "700 NEWPORT CENTER DR NEWPORT BEACH CA 92660",
-        "Description": "INSTALL (4) ILLUMINATED BUILDING ID SIGNS \"PACIFIC LIFE\""
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "U2026-0954",
-        "Applied_Date": "12/03/2026",
-        "Status": "Plan Check Applied",
-        "Address": "330 LA JOLLA DR NEWPORT BEACH CA 92663",
-        "Description": "SFR- REDUCE HEIGHT OF BLOCK WALL TO 42\" AND ADD GLASS TO RAISE TO 5'H"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "U2026-0955",
-        "Applied_Date": "12/04/2026",
-        "Status": "Plan Check Applied",
-        "Address": "2315 16TH ST NEWPORT BEACH CA 92663",
-        "Description": "DEMO SFR AND ATTACHED GARAGE, INCLUDES SEWER CAP"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "U2026-0956",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "2297 LA LINDA CT NEWPORT BEACH CA 92660",
-        "Description": "SFR - BLOCK WALLS 80 LF X 6' HIGH (MAX) *CITY STANDARD*"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "U2026-0957",
-        "Applied_Date": "12/04/2026",
-        "Status": "Plan Check Applied",
-        "Address": "341 BAYSIDE DR NEWPORT BEACH CA 92660",
-        "Description": "ON-SITE ACCESSIBILITY IMPROVEMENTS - REPOSITION TRUNCATED DOMES AT BOTTOM OF RAMPS AND WIDENING"
+        "Address": "VETERANS MEMORIAL PARK CA",
+        "Description": ""
     },
     {
         "City": "Newport Beach",
@@ -2796,7 +2526,7 @@
         "Applied_Date": "12/10/2026",
         "Status": "Applied",
         "Address": "519 POPPY AVE NEWPORT BEACH CA 92625",
-        "Description": "RET WALLS - 6' X 6' & 8' X 6'"
+        "Description": "DUPLEX- RET WALLS - 6' X 6' & 8' X 6', INSIDE THE P/L"
     },
     {
         "City": "Newport Beach",
@@ -2805,34 +2535,43 @@
         "Applied_Date": "12/10/2026",
         "Status": "Applied",
         "Address": "519 POPPY AVE NEWPORT BEACH CA 92625",
-        "Description": "RET WALL 5' & 16' W/ TEMP SHORING"
+        "Description": "DUPLEX - TEMP SHORING"
     },
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "XC2026-0570",
-        "Applied_Date": "12/03/2026",
+        "Record_Number": "U2026-0974",
+        "Applied_Date": "12/11/2026",
         "Status": "Plan Check Applied",
-        "Address": "22 CORPORATE PLZ NEWPORT BEACH CA 92660",
-        "Description": "COMM - MENS AND WOMENS RESTROOM UPGRADES AT 2ND FLOOR - 11 SF"
+        "Address": "224 IRIS AVE NEWPORT BEACH CA 92625",
+        "Description": "DEMO SFR & GARAGE 3051 SF. 3 BEDROOMS. SEWER CAP INCLUDED"
     },
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "XC2026-0571",
-        "Applied_Date": "12/03/2026",
+        "Record_Number": "U2026-0975",
+        "Applied_Date": "12/11/2026",
         "Status": "Issued",
-        "Address": "5140 CAMPUS DR NEWPORT BEACH CA 92660",
-        "Description": "COMM - TPO OVERLAY OF (E) ROOF - 35 SQUARES"
+        "Address": "302 SAPPHIRE AVE NEWPORT BEACH CA 92662",
+        "Description": "DEMO 1506 SF, 3 BDRM SFR AND ATTACHED GARAGE, INCLUDES SEWER CAP"
     },
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "XC2026-0572",
-        "Applied_Date": "12/04/2026",
-        "Status": "Plan Check Applied",
-        "Address": "21133 NEWPORT COAST DR NEWPORT BEACH CA 92657",
-        "Description": "COMM - R/R (2) 7.5 TON CONDENSER UNITS, (2) INDOOR COILS"
+        "Record_Number": "U2026-0976",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "10 KINGSPORT DR NEWPORT BEACH CA 92657",
+        "Description": "SFR - ADDTL SCOPE - DEMO POOL (REV2026-2290)"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "U2026-0977",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "1921 SABRINA TER NEWPORT BEACH CA 92625",
+        "Description": "NEW PRIVATE SFR POOL AND ATTACHED SPA WITH BAJA SHELF FOR A SINGLE-FAMILY RESIDENCE (PRIVATE, NON-COMMERCIAL USE). PILE-SUPPORTED SHOTCRETE POOL, APPROX. 175 SF WATER SURFACE, 6'-0\" MAX. DEPTH, INFINITY EDGE WITH RECIRCULATING CATCH BASIN, (9) 18\" DIA. C.I.P. CONCRETE PILES PER POOL ENGINEERING, INC. INCLUDES POOL EQUIPMENT, PLUMBING, ELECTRICAL, BONDING, POOL BARRIER AND DROWNING PREVENTION (EXIT ALARMS AND POOL ALARM). SEPARATE PERMIT FROM NEW SFR XR2026-1571."
     },
     {
         "City": "Newport Beach",
@@ -2851,204 +2590,6 @@
         "Status": "Plan Check Applied",
         "Address": "888 SAN CLEMENTE DR NEWPORT BEACH CA 92660",
         "Description": "COMM - T.I. 1ST FLOOR RESTROOM 10 SF"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3158",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "4300 HILARIA WAY NEWPORT BEACH CA 92663",
-        "Description": "Tear off and dispose of the existing roof system; repair sheathing as needed. Install 2 layers of synthetic underlayment, then install comp shingles on the first story (8.3 SQ). Install 3-ply modified bitumen torch-down on the second story (6.3 SQ)."
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3159",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "4304 HILARIA WAY NEWPORT BEACH CA 92663",
-        "Description": "Tear off and dispose of the existing roof system; repair sheathing as needed. Install 2 layers of synthetic underlayment, then install comp shingles on the first story (8.3 SQ). Install 3-ply modified bitumen torch-down on the second story (6.3 SQ)."
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3160",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "4308 HILARIA WAY NEWPORT BEACH CA 92663",
-        "Description": "Tear off and dispose of the existing roof system; repair sheathing as needed. Install 2 layers of synthetic underlayment, then install comp shingles on the first story (8.3 SQ). Install 3-ply modified bitumen torch-down on the second story (6.3 SQ)."
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3161",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "1600 BALBOA AVE NEWPORT BEACH CA 92662",
-        "Description": "SFR - R/R (2) WINDOW IN SAME LOCATIONS, SAME SIZES"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3162",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "430 SANTA ANA AVE NEWPORT BEACH CA 92663",
-        "Description": "Tear off shingles. Install 1 layer of synthetic felt and new Owens Corning Duration Cool shingles."
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3163",
-        "Applied_Date": "12/03/2026",
-        "Status": "Plan Check Applied",
-        "Address": "1549 PLACENTIA AVE NEWPORT BEACH CA 92663",
-        "Description": "MFR - PEX REPIPE (57 UNITS)"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3164",
-        "Applied_Date": "12/03/2026",
-        "Status": "Plan Check Applied",
-        "Address": "1301 GALAXY DR NEWPORT BEACH CA 92660",
-        "Description": "SFR - REPLACE EXTERIOR RAILING AND BALUSTERS AT THE EXTERIOR PORCH, EXTERIOR STAIRS AND LANDING"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3165",
-        "Applied_Date": "12/03/2026",
-        "Status": "Plan Check Applied",
-        "Address": "1936 GALAXY DR NEWPORT BEACH CA 92660",
-        "Description": "SFR - INSTL (N) GROUND MOUNTED GENERATOR 26 KW W/ 200A AUTO TRANSFER SWITCH"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3166",
-        "Applied_Date": "12/03/2026",
-        "Status": "Plan Check Applied",
-        "Address": "941 VIA LIDO SOUD NEWPORT BEACH CA 92663",
-        "Description": "SFR - INSTL (N) ROOFTOP GENERATOR 26 KW W/ 200A AUTO TRANSFER SWITCH (2)"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3167",
-        "Applied_Date": "12/03/2026",
-        "Status": "Plan Check Applied",
-        "Address": "1924 GALAXY DR NEWPORT BEACH CA 92660",
-        "Description": "SFR - INSTL (N) GROUND MOUNTED GENERATOR 26 KW W/ 200A AUTO TRANSFER SWITCH WITH DISTRIBUTION PANEL"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3168",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "2420 FIRST AVE NEWPORT BEACH CA 92625",
-        "Description": "DUPLEX REROOF - T/O (E) SHINGLE ROOFING. R/R WOOD AS NEEDED. INSTALL COMPOSITION SHINGLES W/ SYNTHETIC UNDERLAYMENT. 30 SQUARES"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3169",
-        "Applied_Date": "12/03/2026",
-        "Status": "Applied",
-        "Address": "1807 PORT MANLEIGH PL NEWPORT BEACH CA 92660",
-        "Description": "SFR - NEW ATTACHED SOLID ROOF PATIO COVER W/ HEATERS AND LIGHTS, GAS TO FIREPIT AND FIREPLACE, ELEC TO BBQ AND PATIO COVER"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3170",
-        "Applied_Date": "12/03/2026",
-        "Status": "Issued",
-        "Address": "1500 SEACREST DR NEWPORT BEACH CA 92625",
-        "Description": "36 square re roof over existing re roof"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3171",
-        "Applied_Date": "12/03/2026",
-        "Status": "Applied",
-        "Address": "15 TORREY PINES LN NEWPORT BEACH CA 92660",
-        "Description": "SFR ALT (E) ROOF FRAMING FOR SOLAR PV SYSTEM (PV2026-0305)"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3172",
-        "Applied_Date": "12/04/2026",
-        "Status": "Void",
-        "Address": "2 CLEARVIEW NEWPORT BEACH CA 92657",
-        "Description": "26kw Generac generator Installation"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3173",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "2021 DIANA LN NEWPORT BEACH CA 92660",
-        "Description": "SFR - REPL (2) TOILETS (2) VANITIES. PER CITY STANDARD"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3174",
-        "Applied_Date": "12/04/2026",
-        "Status": "Void",
-        "Address": "2 CLEARVIEW NEWPORT BEACH CA 92657",
-        "Description": "26 Kw generator installation"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3175",
-        "Applied_Date": "12/04/2026",
-        "Status": "Void",
-        "Address": "2024 NAUTILUS LN NEWPORT BEACH CA 92660",
-        "Description": "28 kw generator installation"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3176",
-        "Applied_Date": "12/04/2026",
-        "Status": "Applied",
-        "Address": "1713 MIRAMAR DR NEWPORT BEACH CA 92661",
-        "Description": "NEW 3-STORY SINGLE FAMILY HOME: \u00b7DEMO EXISTING HOME AND SCRAPE LOT FOR NEW BUILD \u00b7BUILD NEW HOME: 3,323 BUILDING AREA / 2,938 LIVING SPACE \u00b74 BEDROOM / 4.5 BATH \u00b7WOOD FRAMING OVER CONCRETE SLAB FOUNDATION \u00b7NEW HARDSCAPE & LANDSCAPE"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3177",
-        "Applied_Date": "12/04/2026",
-        "Status": "Applied",
-        "Address": "1507 DOROTHY LN NEWPORT BEACH CA 92660",
-        "Description": "SFR - **ADD'L SCOPE** RELOCATE GARAGE DOOR AND DRIVEWAY ENTRY"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3178",
-        "Applied_Date": "12/04/2026",
-        "Status": "Issued",
-        "Address": "986 BAYSIDE COVE W NEWPORT BEACH CA 92660",
-        "Description": "Remove existing roofing material, install new sheathing as needed, install new GAF Tigerpaw underlayment, install new GAF Grand Sequoia shingles, color Autumn Brown ESR 3267"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3179",
-        "Applied_Date": "12/04/2026",
-        "Status": "Applied",
-        "Address": "25 CAMBRIA DR NEWPORT BEACH CA 92625",
-        "Description": "NEW 1-STORY SINGLE FAMILY RESIDENCE First Floor Area: 4433 SF Garage Area: 722 SF"
     },
     {
         "City": "Newport Beach",
@@ -3633,16 +3174,106 @@
         "Applied_Date": "12/10/2026",
         "Status": "Applied",
         "Address": "20232 BIRCH ST NEWPORT BEACH CA 92660",
-        "Description": "SFR - *AS-BUILT* (N) STORAGE BLDG 466 SF, (N) PATIO COVER 130 SF ATT TO CARPORT (I25-6369 & I25-6175) (XR2026-3242)"
+        "Description": "SFR - *AS-BUILT* (N) STORAGE BLDG 466 SF, (N) SOLID ROOF PATIO COVER 130 SF ATT TO CARPORT (I25-6369 & I25-6175) (XR2026-3242)"
     },
     {
         "City": "Newport Beach",
-        "Category": "Plan",
-        "Record_Number": "PA2026-0253",
-        "Applied_Date": "",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3245",
+        "Applied_Date": "12/10/2026",
+        "Status": "Plan Check Applied",
+        "Address": "113 41ST ST NEWPORT BEACH CA 92663",
+        "Description": "DUPLEX - 1,500 SF REMODEL, R/R 15 WINDOWS AND 16 DOORS, (N) OUTSIDE SHOWER, RE-STUCCO BUILDING"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3246",
+        "Applied_Date": "12/10/2026",
+        "Status": "Applied",
+        "Address": "4288 HALF DOME PL Unit: BLDG 2 NEWPORT BEACH CA 92660",
+        "Description": "NEW MFR 3-PLEX 5374/1514 SF \"PARK PALM\""
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3247",
+        "Applied_Date": "12/10/2026",
+        "Status": "Applied",
+        "Address": "4288 HALF DOME PL Unit: BLDG 3 NEWPORT BEACH CA 92660",
+        "Description": "NEW MFR 3-PLEX 5374/1514 SF \"PARK PALM\""
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3248",
+        "Applied_Date": "12/10/2026",
+        "Status": "Applied",
+        "Address": "4288 HALF DOME PL Unit: BLDG 4 NEWPORT BEACH CA 92660",
+        "Description": "NEW MFR 3-PLEX 5374/1514 SF \"PARK PALM\""
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3249",
+        "Applied_Date": "12/10/2026",
         "Status": "Void",
-        "Address": "100 CIVIC CENTER DR NEWPORT BEACH CA 92660",
-        "Description": "TEST TEST TEST"
+        "Address": "4288 HALF DOME PL Unit: BLDG 4 NEWPORT BEACH CA 92660",
+        "Description": "NEW MFR 3-PLEX 5374/1514 SF \"PARK PALM\""
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3250",
+        "Applied_Date": "12/10/2026",
+        "Status": "Applied",
+        "Address": "4288 HALF DOME PL Unit: BLDG 5 NEWPORT BEACH CA 92660",
+        "Description": "NEW MFR 5-PLEX 9840/2464 SF \"PARK PALM\""
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3251",
+        "Applied_Date": "12/10/2026",
+        "Status": "Applied",
+        "Address": "4288 HALF DOME PL Unit: BLDG 6 NEWPORT BEACH CA 92660",
+        "Description": "NEW MFR 6-PLEX 11822/2944 SF \"PARK PALM\""
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3252",
+        "Applied_Date": "12/11/2026",
+        "Status": "Plan Check Applied",
+        "Address": "9 CASTAWAYS NORTH NEWPORT BEACH CA 92663",
+        "Description": "SFR - INTERIOR ALTERATION OF KITCHEN/DINING ROOM & PRIMARY BATH. APPROX 500 SF"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3253",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "430 GOLDENROD AVE NEWPORT BEACH CA 92625",
+        "Description": "Garage addition: extend garage towards back alley to align with wall of unit above. Add (1) new exterior sconce. New garage door. Upgrade electrical panel and replace electrical meter."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3254",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "2104 OCEAN FRONT E NEWPORT BEACH CA 92661",
+        "Description": "SFR - R/R (4) SLIDING DOORS RETROFIT"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3255",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "254 DRIFTWOOD RD NEWPORT BEACH CA 92625",
+        "Description": "New single family residence with 6,444 sf above grade, 1,689 sf basement, and 1,798 sf subterranean garage."
     },
     {
         "City": "Newport Beach",
@@ -3679,5 +3310,23 @@
         "Status": "Pending",
         "Address": "600 BAY AVE E Unit: A NEWPORT BEACH CA 92661",
         "Description": "Demolition of approximately 16,700 square feet of existing commercial buildings occupied by a mix of uses including retail, service, office, restaurants and outdoor dining areas. In its place will be the proposed development of approximately 33,711 square feet of commercial uses designed for occupancy by a mix of uses including retail, service uses, office, an arcade (s), an event venue, other recreational and entertainment uses, restaurants and outdoor dining areas where a maximum of 33,728 square feet (1.0 FAR) is allowed."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Plan",
+        "Record_Number": "CEO20260081",
+        "Applied_Date": "",
+        "Status": "Approved",
+        "Address": "4501 TREMONT LN NEWPORT BEACH CA 92625",
+        "Description": "Originally approved under XR2025-3459, revision (REV2026-2115) for a change of design professional, 2022 SF reduction in habitable area, removal of ADU from scope of work, and increase garage by 201 SF. The resulting SFR is 10,366 SF/2,252 SF garage"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Plan",
+        "Record_Number": "CEO20260082",
+        "Applied_Date": "",
+        "Status": "Approved",
+        "Address": "424 MENDOZA TER NEWPORT BEACH CA 92625",
+        "Description": "New 5,766 SF residence with an attached 780 SF garage. Project complies with applicable development standards from the R-1-6000 Zoning District."
     }
 ]
