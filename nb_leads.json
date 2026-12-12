@@ -353,6 +353,15 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
+        "Record_Number": "E2026-0994",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "",
+        "Description": "ELEC- INSTALL 5 OUTLETS, 5 LIGHT FIXTURES AND 20 LOW VOLTAGE LIGHTS *S2026-0203*"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
         "Record_Number": "FC2026-0185",
         "Applied_Date": "12/09/2026",
         "Status": "Applied",
@@ -587,6 +596,15 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
+        "Record_Number": "H2026-0765",
+        "Applied_Date": "12/12/2026",
+        "Status": "Issued",
+        "Address": "519 FULLERTON AVE NEWPORT BEACH CA 92663",
+        "Description": "Changeout 80k furnace in attic. Same location. Replace (10) ducts."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
         "Record_Number": "M2026-0108",
         "Applied_Date": "12/11/2026",
         "Status": "Plan Check Applied",
@@ -616,7 +634,7 @@
         "Category": "Permit",
         "Record_Number": "M2026-0111",
         "Applied_Date": "12/11/2026",
-        "Status": "Applied",
+        "Status": "Plan Check Applied",
         "Address": "824 HARBOR ISLAND DR NEWPORT BEACH CA 92660",
         "Description": "SFR - R/R (3) PIPE PILES"
     },
@@ -625,7 +643,7 @@
         "Category": "Permit",
         "Record_Number": "M2026-0112",
         "Applied_Date": "12/11/2026",
-        "Status": "Applied",
+        "Status": "Plan Check Applied",
         "Address": "18 BALBOA COVES NEWPORT BEACH CA 92663",
         "Description": "SFR - R/R DECKING ON FLOATING DOCK, GANGWAY AND PIER W/ NEW TREX DECKING"
     },
@@ -634,7 +652,7 @@
         "Category": "Permit",
         "Record_Number": "M2026-0113",
         "Applied_Date": "12/11/2026",
-        "Status": "Applied",
+        "Status": "Plan Check Applied",
         "Address": "914 BALBOA BLVD E NEWPORT BEACH CA 92661",
         "Description": "SFR - R/R CONCRETE PILE ONLY"
     },
@@ -871,6 +889,15 @@
         "Status": "Issued",
         "Address": "709 CAMEO HIGHLANDS DR NEWPORT BEACH CA 92625",
         "Description": "SFR - R/R 120' OF MAIN GAS LINE"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "P2026-1457",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "1917 YACHT COLINIA NEWPORT BEACH CA 92660",
+        "Description": "PLUMB - GAS TO BBQ *S2026-0203*"
     },
     {
         "City": "Newport Beach",
@@ -1294,6 +1321,15 @@
         "Status": "Plan Check Applied",
         "Address": "1580 MONROVIA AVE NEWPORT BEACH CA 92663",
         "Description": "NEW CONSTRUCTION INSTALLATION OF ROOF MOUNT PHOTOVOLTAIC SYSTEMS FOR EACH UNIT, INCLUDING A NEW IQ COMBINER IN UNIT GARAGES. TOWNHOMES 2.64kW - (6) MODULES & MICROINVERTERS 51 UNITS"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "PV2026-0371",
+        "Applied_Date": "12/11/2026",
+        "Status": "Plan Check Applied",
+        "Address": "7 DEERWOOD LN NEWPORT BEACH CA 92660",
+        "Description": "SFR INSTALL SOLAR PV 15.840 KW, 36 MODULES AND 4 ENERGY STORAGE SYSTEMS"
     },
     {
         "City": "Newport Beach",
@@ -1784,6 +1820,15 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
+        "Record_Number": "REV2026-2291",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "9 VIA PALLADIO NEWPORT BEACH CA 92657",
+        "Description": "REV 4-DELTA 7 - OMIT REPLACEMENT OF FRONT DOOR AND TRANSOM WINDOW"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
         "Record_Number": "RW2026-0036",
         "Applied_Date": "12/07/2026",
         "Status": "Issued",
@@ -1957,7 +2002,7 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2033",
         "Applied_Date": "12/07/2026",
-        "Status": "Issued",
+        "Status": "Final",
         "Address": "315 SAPPHIRE AVE NEWPORT BEACH CA 92662",
         "Description": "CONCRETE POUR"
     },
@@ -1993,7 +2038,7 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2037",
         "Applied_Date": "12/07/2026",
-        "Status": "Issued",
+        "Status": "Final",
         "Address": "1 PUBLIC ROW NB NEWPORT BEACH CA 92660",
         "Description": "TNP for street improvements at 960 W 16th, Costa Mesa (TR 19345), N2026-0453"
     },
@@ -2074,7 +2119,7 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2046",
         "Applied_Date": "12/09/2026",
-        "Status": "Issued",
+        "Status": "Final",
         "Address": "316 ORCHID AVE NEWPORT BEACH CA 92625",
         "Description": "CONCRETE POUR"
     },
@@ -2128,7 +2173,7 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2052",
         "Applied_Date": "12/10/2026",
-        "Status": "Issued",
+        "Status": "Final",
         "Address": "429 CARNATION AVE Unit: A NEWPORT BEACH CA 92625",
         "Description": "CONCRETE POUR"
     },
@@ -2137,7 +2182,7 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2053",
         "Applied_Date": "12/10/2026",
-        "Status": "Issued",
+        "Status": "Final",
         "Address": "2920 NEWPORT BLVD NEWPORT BEACH CA 92663",
         "Description": "SCE VAULT LID REPLACEMENT. SCE BLANKET PERMIT WORK."
     },
@@ -2590,6 +2635,15 @@
         "Status": "Plan Check Applied",
         "Address": "888 SAN CLEMENTE DR NEWPORT BEACH CA 92660",
         "Description": "COMM - T.I. 1ST FLOOR RESTROOM 10 SF"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XC2026-0575",
+        "Applied_Date": "12/11/2026",
+        "Status": "Applied",
+        "Address": "4667 MACARTHUR BLVD NEWPORT BEACH CA 92660",
+        "Description": "Commerical TI \"T-Mobile\" Radio Swap and relocate existing radios. Square footage remains the same, not adding or subtracting square footage"
     },
     {
         "City": "Newport Beach",
@@ -3274,6 +3328,15 @@
         "Status": "Applied",
         "Address": "254 DRIFTWOOD RD NEWPORT BEACH CA 92625",
         "Description": "New single family residence with 6,444 sf above grade, 1,689 sf basement, and 1,798 sf subterranean garage."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "XR2026-3256",
+        "Applied_Date": "12/11/2026",
+        "Status": "Issued",
+        "Address": "2334 NAPLES NEWPORT BEACH CA 92660",
+        "Description": "MFR - ALT R/R DRYWALL & INSULATION 1,880 SF"
     },
     {
         "City": "Newport Beach",
