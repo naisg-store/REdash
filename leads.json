@@ -1,5 +1,17 @@
 [
   {
+    "id": "B2026-009240",
+    "date": "12/13/2026",
+    "address": "6732 Marilyn Dr",
+    "zip": "Unknown",
+    "event": "Residential Re-roof",
+    "description": "TEAR OFF EXISTING ROOF; REPLACE SHEATHING AS NEEDED, RE-ROOF W/ NEW GAF COMP SINGLE (4:12 ROOF SLOPE), 25 SQS, MANUFACTURER'S SPEC SHEET TO BE ON SITE.",
+    "status": "Permit Issued",
+    "action": "General Construction",
+    "scope": "Heavy Capital",
+    "contractor": "GC Attached"
+  },
+  {
     "id": "26TMP-022216",
     "date": "12/12/2026",
     "address": "6612 Cedarwood Dr",
@@ -9,6 +21,18 @@
     "status": "Permit Issued",
     "action": "General Construction",
     "scope": "Micro / Routine",
+    "contractor": "GC Attached"
+  },
+  {
+    "id": "C2026-009239",
+    "date": "12/12/2026",
+    "address": "16355 Maruffa Cir",
+    "zip": "Unknown",
+    "event": "Residential Combo",
+    "description": "Provide New Kitchen Expansion & Interior Remodeling.",
+    "status": "Permit Issued",
+    "action": "Major Remodel / Flipper",
+    "scope": "Heavy Capital",
     "contractor": "GC Attached"
   },
   {

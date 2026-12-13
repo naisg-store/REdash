@@ -785,15 +785,6 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
-        "Record_Number": "NB2026-0135",
-        "Applied_Date": "12/05/2026",
-        "Status": "Applied",
-        "Address": "",
-        "Description": "Renewing existing certification."
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
         "Record_Number": "NB2026-0136",
         "Applied_Date": "12/07/2026",
         "Status": "Void",
@@ -1330,15 +1321,6 @@
         "Status": "Plan Check Applied",
         "Address": "7 DEERWOOD LN NEWPORT BEACH CA 92660",
         "Description": "SFR INSTALL SOLAR PV 15.840 KW, 36 MODULES AND 4 ENERGY STORAGE SYSTEMS"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "REV2026-2235",
-        "Applied_Date": "12/05/2026",
-        "Status": "Slipsheeted",
-        "Address": "705 NARCISSUS AVE NEWPORT BEACH CA 92625",
-        "Description": "REV 2 - DELTA 2 REVISION TO ADD (1) HEAD AT 2ND FLOOR (UNIT B) HALL. REVISED HYDROCALC"
     },
     {
         "City": "Newport Beach",
@@ -2074,7 +2056,7 @@
         "Category": "Permit",
         "Record_Number": "SC2026-2041",
         "Applied_Date": "12/08/2026",
-        "Status": "Issued",
+        "Status": "Final",
         "Address": "3300 NEWPORT BLVD NEWPORT BEACH CA 92663",
         "Description": "LIDO HOUSE HOTEL EVENT ( CAR ON DISPLAY)"
     },
@@ -2360,6 +2342,15 @@
     {
         "City": "Newport Beach",
         "Category": "Permit",
+        "Record_Number": "SC2026-2073",
+        "Applied_Date": "12/13/2026",
+        "Status": "Applied (Online)",
+        "Address": "106 PEARL AVE NEWPORT BEACH CA 92662",
+        "Description": "Dumpster in front of 106 Pearl and 108 Pearl Avenue for 3 days -- 12/14 to 12/16 pickup"
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
         "Record_Number": "SEBRSS2026-0278",
         "Applied_Date": "12/11/2026",
         "Status": "Applied",
@@ -2382,6 +2373,24 @@
         "Applied_Date": "12/11/2026",
         "Status": "Applied",
         "Address": "3801 COAST HWY E NEWPORT BEACH CA 92625",
+        "Description": ""
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SEBRSS2026-0281",
+        "Applied_Date": "12/12/2026",
+        "Status": "Issued",
+        "Address": "1801 BAYSIDE DR NEWPORT BEACH CA 92625",
+        "Description": ""
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SEBRSS2026-0282",
+        "Applied_Date": "12/12/2026",
+        "Status": "Applied",
+        "Address": "1801 BAYSIDE DR NEWPORT BEACH CA 92625",
         "Description": ""
     },
     {
@@ -2428,6 +2437,15 @@
         "Status": "Issued",
         "Address": "1600 BALBOA BLVD W NEWPORT BEACH CA 92663",
         "Description": "28 Solar Flo Heaters for Annual Opening Night of the Boat Parade at Marina Park."
+    },
+    {
+        "City": "Newport Beach",
+        "Category": "Permit",
+        "Record_Number": "SEFD2026-0238",
+        "Applied_Date": "12/12/2026",
+        "Status": "Applied",
+        "Address": "3434 VIA LIDO NEWPORT BEACH CA 92663",
+        "Description": "2027 NEWPORT BEACH INTERNATIONAL BOAT SHOW"
     },
     {
         "City": "Newport Beach",
@@ -2644,24 +2662,6 @@
         "Status": "Applied",
         "Address": "4667 MACARTHUR BLVD NEWPORT BEACH CA 92660",
         "Description": "Commerical TI \"T-Mobile\" Radio Swap and relocate existing radios. Square footage remains the same, not adding or subtracting square footage"
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3180",
-        "Applied_Date": "12/05/2026",
-        "Status": "Applied",
-        "Address": "21 LOCHMOOR LN NEWPORT BEACH CA 92660",
-        "Description": "1ST FLOOR, 116 SF ADDITION \u00b7NEW LAUNDRY & WALK-IN PANTRY. \u00b7RENOVATION OF THE EXISTING KITCHEN. \u00b7RENOVATION OF THE EXISTING LIVING / DINING AREAS. \u00b7RENOVATION OF THE EXISTING GUEST BEDROOM SUITE. \u00b7NEW OFFICE & PARLOR ROOM. 2ND FLOOR, 80 SF ADDITION \u00b7RENOVATION OF THE EXISTING MASTER SUITE. \u00b7NEW EXERCISE ROOM & SITTING ROOM AREAS. \u00b7RAISE DORMER ROOF AT NEW BONUS ROOM / BATHROOM AREA. \u00b7RENOVATION OF ALL THE EXISTING BATHROOMS. \u00b7NEW LOCATION OF THE ELEVATOR."
-    },
-    {
-        "City": "Newport Beach",
-        "Category": "Permit",
-        "Record_Number": "XR2026-3181",
-        "Applied_Date": "12/05/2026",
-        "Status": "Applied",
-        "Address": "24 NARBONNE NEWPORT BEACH CA 92660",
-        "Description": "addition 0f 77.5 Sf and remodeling of 2634 sf, including all bath rooms and kitchen,raising the dining room ceiling and installing 12'x8' folding door,remodeling of living room,dining room,master bed room and walk-in closets,remodeling of reteat room(upper floor) remodeling the bar in recreation room. stucco finish over all river stones on exterior elevation and painting the existing stucco. replacing all (E) doors and windows within their rough openings and adding few new ones which marked new on elevation sheet. installation of new fire sprinkler NFPA-13D system under separate permit."
     },
     {
         "City": "Newport Beach",
